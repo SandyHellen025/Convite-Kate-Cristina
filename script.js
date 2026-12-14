@@ -1,7 +1,7 @@
 // CONFIGURAÇÃO: coloque o telefone de WhatsApp de quem receberá as confirmações.
 // Use código do país + DDD + número, somente números. Exemplo: 5511999999999
 // Se ficar vazio, o WhatsApp abrirá a opção de escolher uma conversa/contato.
-const WHATSAPP_NUMBER = "6199163397";
+const WHATSAPP_NUMBER = "61991633297";
 
 const openButton = document.getElementById("openButton");
 const reopenButton = document.getElementById("reopenButton");
