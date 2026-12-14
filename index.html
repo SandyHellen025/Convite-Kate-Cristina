@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210d2e">
+  <meta name="description" content="Um convite especial para os 15 anos de Kate Cristina.">
+  <title>Convite | 15 anos de Kate Cristina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <section class="intro" id="intro" aria-labelledby="intro-title">
+      <p class="eyebrow">Uma noite mágica está chegando</p>
+      <h1 id="intro-title">Você recebeu um convite especial</h1>
+      <p class="intro-copy">Toque no selo para abrir o envelope.</p>
+
+      <button class="envelope-button" id="openButton" type="button" aria-label="Abrir o envelope do convite">
+        <img src="imagens/envelope.webp" alt="Envelope roxo e dourado com lanternas, flores e selo de sol" class="envelope-image">
+        <span class="tap-hint"><span class="sparkle">✦</span> Toque para abrir <span class="sparkle">✦</span></span>
+      </button>
+    </section>
+
+    <section class="invitation hidden" id="invitation" aria-labelledby="invitation-title" aria-hidden="true">
+      <div class="invitation-heading">
+        <p class="eyebrow">Com carinho, você é nosso convidado</p>
+        <h2 id="invitation-title">Kate Cristina • 15 anos</h2>
+      </div>
+      <figure class="invitation-art">
+        <img src="imagens/convite.webp" alt="Convite roxo e dourado dos 15 anos de Kate Cristina, com castelo, lanternas e flores. Data 16 de janeiro, às 16 horas, no Yves Festas e Eventos.">
+      </figure>
+      <div class="actions">
+        <a class="action-button primary" id="rsvpButton" href="#" target="_blank" rel="noopener">
+          <span aria-hidden="true">✧</span> Confirmar presença pelo WhatsApp
+        </a>
+        <a class="action-button secondary" href="https://www.google.com/maps/search/?api=1&query=Yves+Festas+e+Eventos" target="_blank" rel="noopener">
+          <span aria-hidden="true">⌖</span> Ver localização
+        </a>
+        <button class="reopen-button" id="reopenButton" type="button">Voltar ao envelope</button>
+      </div>
+      <p class="footer-note">Será uma alegria celebrar esse momento com você. 💜</p>
+    </section>
+    <footer>Feito com carinho para uma noite inesquecível</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
